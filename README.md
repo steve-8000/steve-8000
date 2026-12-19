@@ -3,8 +3,6 @@
   <img src="./assets/header-light.svg" width="840" alt="Steve Kim">
 </picture>
 
-Building [Thegram](https://thegram.one), one memory shared by people and AI.
-
 TypeScript, Rust, Swift, Python and Go.
 Kubernetes and GitOps infrastructure.
 
