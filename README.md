@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="840" alt="Steve Kim">
+  <img src="./assets/header-light.svg" width="540" alt="Steve Kim">
 </picture>
 
 TypeScript, Rust, Swift, Python and Go.
